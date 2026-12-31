@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<rect width="512" height="512" fill="#ffe08a"/><rect y="300" width="512" height="212" fill="#9fd4f5"/>
+<path d="M50 150Q160 115 256 160Q352 115 462 150V375Q352 345 256 390Q160 345 50 375Z" fill="#fff" stroke="#3b4a5a" stroke-width="6"/>
+<path d="M256 160V190M256 300V390" stroke="#c9ced6" stroke-width="5"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="52" fill="#2b2b2e"><text x="323" y="266" text-anchor="end">DAYBO</text><text x="385" y="266">K</text></g>
+<circle cx="354" cy="248" r="27" fill="#aee0fa"/><circle cx="354" cy="250" r="10" fill="#ffb21c"/>
+<path d="M329 258Q342 242 355 258Q368 244 380 257Q372 275 354 275Q336 275 329 258Z" fill="#5ca653"/>
+<path d="M336 237q4-7 10-3q6-3 8 3z" fill="#fff"/><circle cx="354" cy="248" r="27" fill="none" stroke="#2b2b2e" stroke-width="7"/></svg>
